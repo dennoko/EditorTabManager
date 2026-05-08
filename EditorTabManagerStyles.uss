@@ -1,0 +1,22 @@
+/*
+ * EditorTabManagerStyles.uss
+ * dennoko.dev color schema — CSS variable definitions for future UI Toolkit migration.
+ * The current implementation uses IMGUI (ETMTheme.cs); this file is a color reference.
+ */
+
+:root {
+    --surface-0: #121212;
+    --surface-1: #1e1e1e;
+    --surface-2: #2c2c2c;
+    --outline:   #3a3a3a;
+
+    --text-primary:   #ffffff;
+    --text-secondary: #cccccc;
+    --text-tertiary:  #aaaaaa;
+    --text-disabled:  #555555;
+
+    --semantic-error:   #9b1b30;
+    --semantic-warning: #ffb74d;
+    --semantic-success: #4caf50;
+    --semantic-info:    #64b5f6;
+}
